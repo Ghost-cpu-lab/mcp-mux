@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mcp-mux"
+version = "0.1.0"
+description = "Share one MCP server between several MCP clients: one upstream process, many agents, routed ids, optional turns for exclusive tools."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Ghost-cpu-lab" }]
+requires-python = ">=3.9"
+keywords = ["mcp", "model-context-protocol", "multiplexer", "ai-agents", "claude-code", "gemini-cli"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+mcp-mux = "mcp_mux.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Ghost-cpu-lab/mcp-mux"
+
+[tool.setuptools]
+packages = ["mcp_mux"]
