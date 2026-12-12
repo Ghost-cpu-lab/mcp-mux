@@ -9,7 +9,7 @@ description = "Share one MCP server between several MCP clients: one upstream pr
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "Ghost-cpu-lab" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 keywords = ["mcp", "model-context-protocol", "multiplexer", "ai-agents", "claude-code", "gemini-cli"]
 classifiers = [
   "Programming Language :: Python :: 3",

@@ -42,7 +42,7 @@ single connection.
   error — `busy: 'start_stop_play' is in use by claude-code#1 ...` — so the model knows to wait. Other tools keep working.
 - **Optional `--timeout`:** fail and cancel requests that hang.
 
-Pure Python 3.9+, no dependencies. Unix sockets on Linux and macOS (mode 0600, single daemon guaranteed by a lock
+Pure Python 3.10+, no dependencies. Unix sockets on Linux and macOS (mode 0600, single daemon guaranteed by a lock
 file), localhost TCP everywhere (`--address tcp:127.0.0.1:7777`, also the Windows default).
 
 ## Install
